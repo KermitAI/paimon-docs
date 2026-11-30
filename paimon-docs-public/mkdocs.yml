@@ -1,0 +1,146 @@
+{
+  "site_name": "Paimon Documentation",
+  "site_author": "LadyLeigh",
+  "site_description": "Command reference for Paimon",
+  "theme": {
+    "name": "material",
+    "palette": [
+      {
+        "scheme": "default",
+        "primary": "deep purple",
+        "accent": "pink",
+        "toggle": {
+          "icon": "material/brightness-7",
+          "name": "Switch to dark mode"
+        }
+      },
+      {
+        "scheme": "slate",
+        "primary": "deep purple",
+        "accent": "pink",
+        "toggle": {
+          "icon": "material/brightness-4",
+          "name": "Switch to light mode"
+        }
+      }
+    ],
+    "features": [
+      "navigation.sections",
+      "navigation.top",
+      "navigation.indexes",
+      "search.suggest",
+      "search.highlight",
+      "content.code.copy"
+    ]
+  },
+  "plugins": [
+    "search"
+  ],
+  "markdown_extensions": [
+    "tables",
+    "admonition",
+    "toc"
+  ],
+  "nav": [
+    {
+      "Home": "index.md"
+    },
+    {
+      "Member commands": [
+        {
+          "Twitch and streaming": [
+            {
+              "YouTube": "everyone/twitch-and-streaming/youtube.md"
+            }
+          ]
+        },
+        {
+          "Moderation and safety": [
+            {
+              "Cleanup": "everyone/moderation-and-safety/cleanup.md"
+            },
+            {
+              "Mod": "everyone/moderation-and-safety/mod.md"
+            },
+            {
+              "Reports": "everyone/moderation-and-safety/reports.md"
+            }
+          ]
+        },
+        {
+          "Economy and rewards": [
+            {
+              "Shop": "everyone/economy-and-rewards/shop.md"
+            }
+          ]
+        },
+        {
+          "Games and social": [
+            {
+              "SCP": "everyone/games-and-social/scp.md"
+            },
+            {
+              "WordScramble": "everyone/games-and-social/wordscramble.md"
+            }
+          ]
+        },
+        {
+          "Messages and utilities": [
+            {
+              "Audio": "everyone/messages-and-utilities/audio.md"
+            },
+            {
+              "General": "everyone/messages-and-utilities/general.md"
+            },
+            {
+              "Image": "everyone/messages-and-utilities/image.md"
+            },
+            {
+              "Reminder": "everyone/messages-and-utilities/reminder.md"
+            },
+            {
+              "Tags": "everyone/messages-and-utilities/tags.md"
+            }
+          ]
+        },
+        {
+          "Bot administration": [
+            {
+              "Core": "everyone/bot-administration/core.md"
+            },
+            {
+              "Downloader": "everyone/bot-administration/downloader.md"
+            },
+            {
+              "InteractiveHelp": "everyone/bot-administration/interactivehelp.md"
+            },
+            {
+              "Permissions": "everyone/bot-administration/permissions.md"
+            }
+          ]
+        },
+        {
+          "Other features": [
+            {
+              "fivebells": "everyone/other-features/fivebells.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Administrator commands": [
+        {
+          "Messages and utilities": [
+            {
+              "Audio": "administrator/messages-and-utilities/audio.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Reference": "reference.md"
+    }
+  ]
+}

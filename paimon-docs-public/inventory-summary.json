@@ -1,0 +1,12 @@
+{
+  "total": 1960,
+  "counts": {
+    "everyone": 81,
+    "administrator": 1
+  },
+  "excluded": {
+    "owner": 182,
+    "unverified": 1694,
+    "hidden/disabled": 2
+  }
+}
