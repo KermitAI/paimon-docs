@@ -7,8 +7,8 @@
     "palette": [
       {
         "scheme": "default",
-        "primary": "deep purple",
-        "accent": "pink",
+        "primary": "custom",
+        "accent": "light blue",
         "toggle": {
           "icon": "material/brightness-7",
           "name": "Switch to dark mode"
@@ -16,8 +16,8 @@
       },
       {
         "scheme": "slate",
-        "primary": "deep purple",
-        "accent": "pink",
+        "primary": "custom",
+        "accent": "light blue",
         "toggle": {
           "icon": "material/brightness-4",
           "name": "Switch to light mode"
@@ -31,7 +31,9 @@
       "search.suggest",
       "search.highlight",
       "content.code.copy"
-    ]
+    ],
+    "logo": "assets/paimon-star.svg",
+    "favicon": "assets/paimon-star.svg"
   },
   "plugins": [
     "search"
@@ -142,5 +144,8 @@
     {
       "Reference": "reference.md"
     }
+  ],
+  "extra_css": [
+    "stylesheets/paimon.css"
   ]
 }
