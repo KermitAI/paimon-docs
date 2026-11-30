@@ -1,7 +1,7 @@
 # Welcome to Paimon Documentation
 
 <div class="paimon-hero">
-  <span class="paimon-wordmark">Paimon ✦</span>
+  <img class="paimon-brand-logo" src="assets/paimonappheader.png" alt="Paimon" style="width: 100%; max-width: 580px; height: auto; display: block; margin: 0 auto;">
   <p>Your multi-purpose Discord and Twitch companion.</p>
   <p>Explore commands, features and server management tools.</p>
 </div>
