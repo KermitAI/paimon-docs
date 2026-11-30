@@ -48,13 +48,12 @@
       "Home": "index.md"
     },
     {
-      "Member commands": [
+      "Getting Started": "getting-started.md"
+    },
+    {
+      "Member Commands": [
         {
-          "Twitch and streaming": [
-            {
-              "YouTube": "everyone/twitch-and-streaming/youtube.md"
-            }
-          ]
+          "Overview": "everyone/index.md"
         },
         {
           "Moderation and safety": [
@@ -131,11 +130,42 @@
       ]
     },
     {
-      "Administrator commands": [
+      "Moderator Commands": [
+        {
+          "Overview": "moderator/index.md"
+        }
+      ]
+    },
+    {
+      "Administrator Commands": [
+        {
+          "Overview": "administrator/index.md"
+        },
         {
           "Messages and utilities": [
             {
               "Audio": "administrator/messages-and-utilities/audio.md"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Server Owner Commands": [
+        {
+          "Overview": "guild-owner/index.md"
+        }
+      ]
+    },
+    {
+      "Twitch Integration": [
+        {
+          "Overview": "twitch/index.md"
+        },
+        {
+          "Streaming notifications": [
+            {
+              "YouTube": "everyone/twitch-and-streaming/youtube.md"
             }
           ]
         }
