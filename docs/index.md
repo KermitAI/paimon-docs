@@ -1,6 +1,18 @@
-# Paimon documentation
+# Welcome to Paimon Documentation
 
-A searchable reference for Paimon, your multi-purpose Discord and Twitch companion.
+<div class="paimon-hero">
+  <span class="paimon-wordmark">Paimon ✦</span>
+  <p>Your multi-purpose Discord and Twitch companion.</p>
+  <p>Explore commands, features and server management tools.</p>
+</div>
+
+## Explore the documentation
+
+- [Member commands — General](everyone/messages-and-utilities/general.md)
+- [Twitch and streaming — YouTube](everyone/twitch-and-streaming/youtube.md)
+- [Games — WordScramble](everyone/games-and-social/wordscramble.md)
+- [Administrator commands — Audio](administrator/messages-and-utilities/audio.md)
+- [Command reference and permissions](reference.md)
 
 ## Get started
 
