@@ -28,5 +28,4 @@ This public reference omits owner-only, hidden, disabled, and unverified entries
 
 ## Inventory
 
-- Member: 81 entries
-- Administrator: 1 entries
+Public coverage is expanding in reviewed batches. This release adds 61 command entries covering crates, marriage, Pokémon, polls and Twitch stream management. Owner-only and unverified commands remain excluded.

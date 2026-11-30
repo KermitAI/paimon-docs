@@ -72,6 +72,9 @@
           "Economy and rewards": [
             {
               "Shop": "everyone/economy-and-rewards/shop.md"
+            },
+            {
+              "Crates": "everyone/economy-and-rewards/crates.md"
             }
           ]
         },
@@ -82,6 +85,12 @@
             },
             {
               "WordScramble": "everyone/games-and-social/wordscramble.md"
+            },
+            {
+              "Marriage": "everyone/games-and-social/marriage.md"
+            },
+            {
+              "Pokémon": "everyone/games-and-social/pokemon.md"
             }
           ]
         },
@@ -133,6 +142,13 @@
       "Moderator Commands": [
         {
           "Overview": "moderator/index.md"
+        },
+        {
+          "Economy and rewards": [
+            {
+              "Crates": "moderator/economy-and-rewards/crates.md"
+            }
+          ]
         }
       ]
     },
@@ -145,6 +161,16 @@
           "Messages and utilities": [
             {
               "Audio": "administrator/messages-and-utilities/audio.md"
+            }
+          ]
+        },
+        {
+          "Games and social": [
+            {
+              "Polls": "administrator/games-and-social/polls.md"
+            },
+            {
+              "Marriage": "administrator/games-and-social/marriage.md"
             }
           ]
         }
@@ -166,6 +192,13 @@
           "Streaming notifications": [
             {
               "YouTube": "everyone/twitch-and-streaming/youtube.md"
+            }
+          ]
+        },
+        {
+          "Moderator commands": [
+            {
+              "TwitchBridge — timers, stream settings and streaks": "moderator/twitch-and-streaming/twitchbridge.md"
             }
           ]
         }
