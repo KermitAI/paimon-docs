@@ -1,5 +1,3 @@
 # Administrator commands
 
-Server configuration, roles, verification, automation, embeds and polls will be documented here as reviewed.
-
-- [Audio](messages-and-utilities/audio.md)
+These commands are assigned to this visibility tier in Paimon's current help menu. Actual command execution may have additional requirements.

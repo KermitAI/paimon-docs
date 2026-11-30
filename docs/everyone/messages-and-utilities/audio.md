@@ -1,12 +1,3 @@
-# Audio
+# Reference moved
 
-**Permission category:** Member · Messages and utilities
-
-## audioset
-
-Music configuration options.
-
-**Platform:** discord_prefix · **Declared tier:** everyone
-
-**Syntax:** `.audioset`
-
+This page has been retired during the command visibility review. Use the documentation navigation to find currently assigned commands.

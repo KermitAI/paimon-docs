@@ -1,12 +1,3 @@
-# Audio
+# Reference moved
 
-**Permission category:** Administrator · Messages and utilities
-
-## audioset persistqueue
-
-Toggle persistent queues.  Persistent queues allows the current queue to be restored when the queue closes.
-
-**Platform:** discord_prefix · **Declared tier:** administrator
-
-**Syntax:** `.audioset persistqueue`
-
+This page has been retired during the command visibility review. Use the documentation navigation to find currently assigned commands.

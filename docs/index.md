@@ -8,24 +8,17 @@
 
 ## Explore the documentation
 
-- [Member commands — General](everyone/messages-and-utilities/general.md)
-- [Twitch and streaming — YouTube](everyone/twitch-and-streaming/youtube.md)
-- [Games — WordScramble](everyone/games-and-social/wordscramble.md)
-- [Administrator commands — Audio](administrator/messages-and-utilities/audio.md)
-- [Command reference and permissions](reference.md)
+- [Member commands](everyone/index.md)
+- [Moderator commands](moderator/index.md)
+- [Administrator commands](administrator/index.md)
+- [Server Owner commands](guild-owner/index.md)
+- [Twitch integration](twitch/index.md)
+- [Command reference](reference.md)
 
-## Get started
+## Permission guidance
 
-Use the sidebar to find commands by permission and feature. The default examples use the dot prefix. Your server may use another prefix.
-
-**Command syntax:** angle brackets indicate required arguments; square brackets indicate optional arguments.
-
-## Permissions
-
-Member → Moderator → Administrator → Guild Owner → Bot Owner. Declared tiers are not a guarantee of runtime access. Server rules and custom checks may apply.
-
-This public reference omits owner-only, hidden, disabled, and unverified entries.
+The documentation uses Paimon's current help-menu visibility assignments. A command's visibility does not guarantee that a user can execute it; actual Discord and bot checks still apply.
 
 ## Inventory
 
-Public coverage is expanding in reviewed batches. This release adds 61 command entries covering crates, marriage, Pokémon, polls and Twitch stream management. Owner-only and unverified commands remain excluded.
+39 previously published entries match the current help menu. Unassigned and owner-only entries are withheld while the reference is reconciled.

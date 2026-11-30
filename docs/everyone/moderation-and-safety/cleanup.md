@@ -1,12 +1,3 @@
-# Cleanup
+# Reference moved
 
-**Permission category:** Member · Moderation and safety
-
-## cleanup
-
-Base command for deleting messages.
-
-**Platform:** discord_prefix · **Declared tier:** everyone
-
-**Syntax:** `.cleanup`
-
+This page has been retired during the command visibility review. Use the documentation navigation to find currently assigned commands.

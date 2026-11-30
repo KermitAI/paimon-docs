@@ -56,85 +56,16 @@
           "Overview": "everyone/index.md"
         },
         {
-          "Moderation and safety": [
-            {
-              "Cleanup": "everyone/moderation-and-safety/cleanup.md"
-            },
-            {
-              "Mod": "everyone/moderation-and-safety/mod.md"
-            },
-            {
-              "Reports": "everyone/moderation-and-safety/reports.md"
-            }
-          ]
+          "Marriage": "everyone/reviewed/marriage.md"
         },
         {
-          "Economy and rewards": [
-            {
-              "Shop": "everyone/economy-and-rewards/shop.md"
-            },
-            {
-              "Crates": "everyone/economy-and-rewards/crates.md"
-            }
-          ]
+          "Pokemon Reach": "everyone/reviewed/pokemonreach.md"
         },
         {
-          "Games and social": [
-            {
-              "SCP": "everyone/games-and-social/scp.md"
-            },
-            {
-              "WordScramble": "everyone/games-and-social/wordscramble.md"
-            },
-            {
-              "Marriage": "everyone/games-and-social/marriage.md"
-            },
-            {
-              "Pokémon": "everyone/games-and-social/pokemon.md"
-            }
-          ]
+          "Utility Commands": "everyone/reviewed/utility.md"
         },
         {
-          "Messages and utilities": [
-            {
-              "Audio": "everyone/messages-and-utilities/audio.md"
-            },
-            {
-              "General": "everyone/messages-and-utilities/general.md"
-            },
-            {
-              "Image": "everyone/messages-and-utilities/image.md"
-            },
-            {
-              "Reminder": "everyone/messages-and-utilities/reminder.md"
-            },
-            {
-              "Tags": "everyone/messages-and-utilities/tags.md"
-            }
-          ]
-        },
-        {
-          "Bot administration": [
-            {
-              "Core": "everyone/bot-administration/core.md"
-            },
-            {
-              "Downloader": "everyone/bot-administration/downloader.md"
-            },
-            {
-              "InteractiveHelp": "everyone/bot-administration/interactivehelp.md"
-            },
-            {
-              "Permissions": "everyone/bot-administration/permissions.md"
-            }
-          ]
-        },
-        {
-          "Other features": [
-            {
-              "fivebells": "everyone/other-features/fivebells.md"
-            }
-          ]
+          "Games Corner": "everyone/reviewed/games.md"
         }
       ]
     },
@@ -144,11 +75,7 @@
           "Overview": "moderator/index.md"
         },
         {
-          "Economy and rewards": [
-            {
-              "Crates": "moderator/economy-and-rewards/crates.md"
-            }
-          ]
+          "Crates": "moderator/reviewed/crates.md"
         }
       ]
     },
@@ -158,21 +85,10 @@
           "Overview": "administrator/index.md"
         },
         {
-          "Messages and utilities": [
-            {
-              "Audio": "administrator/messages-and-utilities/audio.md"
-            }
-          ]
+          "Marriage": "administrator/reviewed/marriage.md"
         },
         {
-          "Games and social": [
-            {
-              "Polls": "administrator/games-and-social/polls.md"
-            },
-            {
-              "Marriage": "administrator/games-and-social/marriage.md"
-            }
-          ]
+          "Polls": "administrator/reviewed/polls.md"
         }
       ]
     },
@@ -187,20 +103,6 @@
       "Twitch Integration": [
         {
           "Overview": "twitch/index.md"
-        },
-        {
-          "Streaming notifications": [
-            {
-              "YouTube": "everyone/twitch-and-streaming/youtube.md"
-            }
-          ]
-        },
-        {
-          "Moderator commands": [
-            {
-              "TwitchBridge — timers, stream settings and streaks": "moderator/twitch-and-streaming/twitchbridge.md"
-            }
-          ]
         }
       ]
     },

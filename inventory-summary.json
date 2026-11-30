@@ -1,12 +1,11 @@
 {
-  "total": 1960,
-  "counts": {
-    "everyone": 81,
-    "administrator": 1
+  "public_reviewed_entries": 39,
+  "visibility_counts": {
+    "everyone": 31,
+    "moderator": 3,
+    "administrator": 5,
+    "guild_owner": 0
   },
-  "excluded": {
-    "owner": 182,
-    "unverified": 1694,
-    "hidden/disabled": 2
-  }
+  "withheld_previous_entries": 104,
+  "source": "Current InteractiveHelp export"
 }

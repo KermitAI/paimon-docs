@@ -1,3 +1,3 @@
 # Server Owner commands
 
-Advanced server configuration and management will be documented here after review. Bot-owner-only commands remain private.
+No previously published command entries matched this tier in the latest help menu. Actual command execution may have additional requirements.

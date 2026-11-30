@@ -1,3 +1,3 @@
 # Moderator commands
 
-Moderation, warnings, mutes, message management, tickets, reports and Twitch management will be documented here after permission review.
+These commands are assigned to this visibility tier in Paimon's current help menu. Actual command execution may have additional requirements.

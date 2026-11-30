@@ -1,16 +1,3 @@
-# Reports
+# Reference moved
 
-**Permission category:** Member · Moderation and safety
-
-## report
-
-Send a report.  Use without arguments for interactive reporting, or do `[p]report [text]` to use it non-interactively.
-
-**Platform:** discord_prefix · **Declared tier:** everyone
-
-**Syntax:** `.report [text]`
-
-| Argument | Required | Type | Default | Description |
-| --- | --- | --- | --- | --- |
-| `_report` | No | str | "" | — |
-
+This page has been retired during the command visibility review. Use the documentation navigation to find currently assigned commands.
