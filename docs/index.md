@@ -19,6 +19,6 @@
 
 The documentation uses Paimon's current help-menu visibility assignments. A command's visibility does not guarantee that a user can execute it; actual Discord and bot checks still apply.
 
-## Inventory
+## Command coverage
 
-39 previously published entries match the current help menu. Unassigned and owner-only entries are withheld while the reference is reconciled.
+The staff reference follows the supplied Staff Help categories and command-group assignments. Commands appear under their assigned help group. Discord and bot checks govern execution.

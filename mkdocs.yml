@@ -76,6 +76,15 @@
         },
         {
           "Crates": "moderator/reviewed/crates.md"
+        },
+        {
+          "Moderation": "moderator/staff/moderation.md"
+        },
+        {
+          "Embed": "moderator/staff/embed.md"
+        },
+        {
+          "Stream Alerts": "moderator/staff/stream-alerts.md"
         }
       ]
     },
@@ -88,7 +97,28 @@
           "Marriage": "administrator/reviewed/marriage.md"
         },
         {
-          "Polls": "administrator/reviewed/polls.md"
+          "Moderation": "administrator/staff/moderation.md"
+        },
+        {
+          "Verify Kick": "administrator/staff/verify-kick.md"
+        },
+        {
+          "Crate System": "administrator/staff/crate-system.md"
+        },
+        {
+          "Forms": "administrator/staff/forms.md"
+        },
+        {
+          "Autoroom": "administrator/staff/autoroom.md"
+        },
+        {
+          "Schedular": "administrator/staff/schedular.md"
+        },
+        {
+          "Tickets": "administrator/staff/tickets.md"
+        },
+        {
+          "Welcome": "administrator/staff/welcome.md"
         }
       ]
     },

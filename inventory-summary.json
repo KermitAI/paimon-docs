@@ -1,11 +1,11 @@
 {
-  "public_reviewed_entries": 39,
+  "public_reviewed_entries": 375,
   "visibility_counts": {
     "everyone": 31,
-    "moderator": 3,
-    "administrator": 5,
+    "moderator": 64,
+    "administrator": 280,
     "guild_owner": 0
   },
-  "withheld_previous_entries": 104,
-  "source": "Current InteractiveHelp export"
+  "staff_category_matches": 339,
+  "source": "InteractiveHelp export and supplied Staff Help categories and command groups"
 }
